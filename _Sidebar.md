@@ -9,4 +9,5 @@
 * [安全登录](https://github.com/FranzKafkaYu/x-ui/wiki/%E5%AE%89%E5%85%A8%E7%99%BB%E5%BD%95)  
 * [添加节点](https://github.com/FranzKafkaYu/x-ui/wiki/%E6%B7%BB%E5%8A%A0%E8%8A%82%E7%82%B9)  
 * [电报使用](https://github.com/FranzKafkaYu/x-ui/wiki/Telegram%E4%BD%BF%E7%94%A8)  
+* [常见问题](https://github.com/FranzKafkaYu/x-ui/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
