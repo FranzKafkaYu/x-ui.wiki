@@ -4,7 +4,7 @@ Currently the `install.sh` shell script supports the followings CPU arches:
 * ARM64  
 * S390X  
 
-Before installation,please ensure that you are `root` user and your system  `bash` as shell interpreter，your server can access `Github`  
+Before installation,please ensure that you are `root` user and your system use `bash` as shell interpreter，meanwhile your server can access `Github`  
 And you can use the following command to complete installation:  
 ```
 bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh)    
