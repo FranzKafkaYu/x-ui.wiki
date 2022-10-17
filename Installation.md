@@ -9,7 +9,7 @@ And you can use the following command to complete installation:
 ```
 bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh)    
 ```  
-If you need install a specific version,please add `version` (e.g 0.3.3.9)like this：  
+If you need install a specific version,please add `version` (e.g 0.3.3.9) behind like this：  
 ```
 bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh) 0.3.3.9  
 ```  
