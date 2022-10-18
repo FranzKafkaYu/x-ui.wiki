@@ -1,5 +1,6 @@
 # EN  
 * [Home]()  
+* [Installation](https://github.com/FranzKafkaYu/x-ui/wiki/Installation)  
 # CN  
 * 首页  
 * [软件安装](https://github.com/FranzKafkaYu/x-ui/wiki/%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85)    
