@@ -46,4 +46,20 @@ xray 状态: 运行
 请输入选择 [0-16]: 
 ```  
 And then you can type a number for a specific function.
+# Manual  
+If your system has not been supported by the shell script yet or some others reasons,you can choose install x-ui manually.  
+First you need download the latest released version,please choose the right version according your system.  
+Second upload the package in `root` directory，then use `tar` command to decompress the file,you can follow the instrcutions step by step:  
+```
+cd /root/
+rm x-ui/ /usr/local/x-ui/ /usr/bin/x-ui -rf
+tar zxvf x-ui-linux-amd64.tar.gz
+chmod +x x-ui/x-ui x-ui/bin/xray-linux-* x-ui/x-ui.sh
+cp x-ui/x-ui.sh /usr/bin/x-ui
+cp -f x-ui/x-ui.service /etc/systemd/system/
+mv x-ui/ /usr/local/
+systemctl daemon-reload
+systemctl enable x-ui
+systemctl restart x-ui
+```
 
