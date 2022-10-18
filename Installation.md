@@ -13,6 +13,8 @@ If you need install a specific version,please add `version` (e.g 0.3.3.9) behind
 ```
 bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh) 0.3.3.9  
 ```  
+During the installation,the shell script will request you to set panel `listening port`、`user name`、and `user password`.  
+If you type enter directly,it will set to  default value or remain the original ones.  
 After installation,you can type `x-ui` to enter control menu,and the x-ui status will show below：  
 ```
   x-ui 面板管理脚本
@@ -61,5 +63,9 @@ mv x-ui/ /usr/local/
 systemctl daemon-reload
 systemctl enable x-ui
 systemctl restart x-ui
-```
+```  
+# Upgrade  
+If there are new versions and you want to upgrade,the shell script provides an option to upgrade the latest released version easily.  
+Just type `x-ui` to enter control menu and then type `2` to upgrade.  
+
 
