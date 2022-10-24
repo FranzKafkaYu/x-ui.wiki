@@ -1,0 +1,7 @@
+# Panel Setting  
+This part is used for configuring Panel related,including:  
+- `Listening ip address`:this indicates which IP should be listened by x-ui,if your server do have multiple IP and you want a specific IP to be used,you can configure it at here.If   
+- `Listening port`:this indicates which port should be listened by x-ui,this port shouldn't have been used by other process.Or x-ui can't work properly.  
+- `SSL cert file path`:this will let you set up SSL cert file which will be used to enable HTTPS connection.If you want to enable HTTPS,please set up this properly.Be careful the path should be absolute and ensure x-ui has enough permission to read this file.If you use the integraded SSL issue,please use `fullchain.cer` at here. 
+- `SSL cert key path`：this will let you set up SSL cert file which will be used to enable HTTPS connection.If you want to enable HTTPS,please set up this properly.Be careful the path should be absolute and ensure x-ui has enough permission to read this file. 
+- ``
