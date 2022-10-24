@@ -11,7 +11,7 @@ If you forgot your username or password for some reasons,you can also use this m
 
 # HTTPS 
 If you have set up certs for your panel in `settings`,after restarting panel,you can login your panel via HTTPS.  
-We strongly recommend you enable https for security.And the shell script alsO provides an option to help you issue your own SSL certs easily.  
+We strongly recommend you enable https for security.And the shell script also provides an option to help you issue your own SSL certs easily.  
 
 
 
