@@ -18,7 +18,7 @@ You need to click "modify" and restart panel to take effect.
 # Xray Config  
 Xray Config will let you customize your own config to some degree.  
 And the final config will be generated based on the template and inbounds(located in `/usr/local/x-ui/bin`),if you want costomize you own proxies,please modify `Xray Config`.You can modify the following parts:  
-1. `log`
+1. `log`    
 2. `dns`  
 3. `routing` 
 4. `policy`  
