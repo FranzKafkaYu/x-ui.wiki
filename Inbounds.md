@@ -8,5 +8,9 @@ Inbound is a abstract concept which normally represents a Channel bind to a spec
 - `total`:for restricting users traffic usage,0 means it's unlimited  
 - `expiryTime`:for restricting users by time,0 means there is no limitation  
 - `auto reset`:if enabled,the traffic limitation will be reset monthly  
-- `device alert`: if enabled, 
+- `device alert`: if enabled,when there is a new device connect this inbound,you will receive notification about this  
+- `add user`:will be used to add new user  
+- `disableInsecure`:if enabled,tls handshake will be check full 
+- `network`:choose transport method  
+
  
